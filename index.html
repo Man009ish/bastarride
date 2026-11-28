@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="/bastarride/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="BastarRide - Instant Auto, Bike & Cab Booking in Bastar">
+  <meta name="theme-color" content="#FFB300">
+
+  <!-- iOS / Mobile PWA meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="BastarRide">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>BastarRide - Book Auto, Bike & Cab</title>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <!-- Firebase SDKs (Compat v10.12.2) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+
+  <script>
+    const firebaseConfig = {
+      apiKey: "AIzaSyC7pqJjFsw7Wj0Pc0dD80XRxM8hPqDOyME",
+      authDomain: "bastar-ride-prod.firebaseapp.com",
+      databaseURL: "https://bastar-ride-prod-default-rtdb.asia-southeast1.firebasedatabase.app",
+      projectId: "bastar-ride-prod",
+      storageBucket: "bastar-ride-prod.firebasestorage.app",
+      messagingSenderId: "134338644302",
+      appId: "1:134338644302:web:a7551d86c302664555361f"
+    };
+    firebase.initializeApp(firebaseConfig);
+  </script>
+
+  <!-- Flutter App Loader -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
