@@ -1,6 +1,6 @@
 {
-    "name": "customer_pwa",
-    "short_name": "customer_pwa",
+    "name": "BastarRide",
+    "short_name": "BastarRide",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
