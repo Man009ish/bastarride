@@ -10,8 +10,7 @@
   <meta http-equiv="Expires" content="0">
 
   <title>BastarRide - Jagdalpur Bike Taxi, Auto, Cab & Parcel Booking</title>
-  <meta name="description" content="BastarRide - Jagdalpur & Bastar's own instant Bike Taxi, Auto Rickshaw, Mini Cab, Local Parcel Delivery & Outstation Cab Booking App in Chhattisgarh.">
-  <meta name="keywords" content="BastarRide, Jagdalpur Bike Taxi, Jagdalpur Auto Booking, Bastar Cab Service, Chitrakote Taxi, Dantewada Cab">
+  <meta name="description" content="BastarRide - Jagdalpur & Bastar's own instant Bike Taxi, Auto Rickshaw, Mini Cab, Local Parcel Delivery & Outstation Cab Booking App.">
   <meta name="theme-color" content="#121212">
 
   <meta name="mobile-web-app-capable" content="yes">
@@ -22,22 +21,20 @@
   <link rel="manifest" href="manifest.json">
 
   <script>
-    // यूज़र के मोबाइल में पुराना कैश या पुराना Service Worker हो तो उसे स्वतः साफ़ करें
     if ('serviceWorker' in navigator) {
       navigator.serviceWorker.getRegistrations().then(function(registrations) {
-        for (let registration of registrations) {
-          registration.unregister();
-        }
+        for (let r of registrations) { r.unregister(); }
       });
     }
-    if ('caches' in window) {
-      caches.keys().then(function(names) {
-        for (let name of names) caches.delete(name);
-      });
-    }
+    // दूसरे ऐप से वापस आने पर Android Black Screen से बचाने के लिए रिफ्रेश ट्रिगर
+    document.addEventListener('visibilitychange', function() {
+      if (document.visibilityState === 'visible') {
+        window.dispatchEvent(new Event('resize'));
+      }
+    });
   </script>
 </head>
-<body style="background-color: #121212; margin: 0;">
+<body style="background-color: #FFFFFF; margin: 0;">
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
