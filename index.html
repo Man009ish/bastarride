@@ -2,47 +2,42 @@
 <html lang="hi">
 <head>
   <base href="/bastarride/">
-
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
 
-  <!-- Google Search SEO & Local Bastar Meta Tags -->
   <title>BastarRide - Jagdalpur Bike Taxi, Auto, Cab & Parcel Booking</title>
   <meta name="description" content="BastarRide - Jagdalpur & Bastar's own instant Bike Taxi, Auto Rickshaw, Mini Cab, Local Parcel Delivery & Outstation Cab Booking App in Chhattisgarh.">
-  <meta name="keywords" content="BastarRide, Jagdalpur Bike Taxi, Jagdalpur Auto Booking, Bastar Cab Service, Chitrakote Taxi, Dantewada Cab, Chhattisgarh Ride App, Jagdalpur Parcel Delivery">
-  <meta name="author" content="BastarRide Jagdalpur">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://man009ish.github.io/bastarride/">
-
-  <!-- WhatsApp / Social Media Link Preview -->
-  <meta property="og:title" content="BastarRide - Jagdalpur Bike Taxi, Auto & Cab">
-  <meta property="og:description" content="जगदलपुर और बस्तर की अपनी राइड व पार्सल सेवा — बाइक, ऑटो और कैब तुरंत बुक करें।">
-  <meta property="og:url" content="https://man009ish.github.io/bastarride/">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://man009ish.github.io/bastarride/icons/Icon-512.png">
-
+  <meta name="keywords" content="BastarRide, Jagdalpur Bike Taxi, Jagdalpur Auto Booking, Bastar Cab Service, Chitrakote Taxi, Dantewada Cab">
   <meta name="theme-color" content="#121212">
 
-  <!-- iOS / Mobile PWA meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="BastarRide">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
-
   <link rel="manifest" href="manifest.json">
-</head>
-<body>
-  <!-- Google Search Crawlers के लिए SEO कंटेंट (Flutter लोड होते ही यह स्वतः छिप जाएगा) -->
-  <noscript>
-    <h1>BastarRide - Jagdalpur Bike Taxi, Auto, Cab & Outstation Service</h1>
-    <p>Book instant Bike Taxi, Auto Rickshaw, Mini Cab, and Local Parcel Delivery in Jagdalpur, Dharampura, Chitrakote, Tirathgarh, Dantewada, and Bastar Chhattisgarh.</p>
-  </noscript>
 
-  <!-- Firebase SDKs (Compat v10.12.2) -->
+  <script>
+    // यूज़र के मोबाइल में पुराना कैश या पुराना Service Worker हो तो उसे स्वतः साफ़ करें
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistrations().then(function(registrations) {
+        for (let registration of registrations) {
+          registration.unregister();
+        }
+      });
+    }
+    if ('caches' in window) {
+      caches.keys().then(function(names) {
+        for (let name of names) caches.delete(name);
+      });
+    }
+  </script>
+</head>
+<body style="background-color: #121212; margin: 0;">
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
@@ -60,7 +55,6 @@
     firebase.initializeApp(firebaseConfig);
   </script>
 
-  <!-- Flutter App Loader -->
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
